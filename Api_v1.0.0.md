@@ -3,7 +3,7 @@ forward _void_ **_ExiTimer_OnStart_**();
 
 forward _void_ **_ExiTimer_OnEnd_**();
 
-forward _void_ **_ExiTimer_OnChangeState_**(_bool _state);
+forward _void_ **_ExiTimer_OnChangeState_**(_bool_ state);
 
 
 native _bool_ **ExiTimer_IsStarted**();
