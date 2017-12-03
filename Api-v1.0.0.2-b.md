@@ -1,8 +1,3 @@
-## [ExiTimer] Core
-Timer for all game on source engine
-
-### [Api](wiki/Api-v1.0.0.2-b/)
-
 # Core
 forward _void_ **_ExiTimer_OnStart_**();
 
