@@ -8,6 +8,8 @@ native _bool_ **ExiTimer_IsStarted**();
 
 native _bool_ **ExiTimer_IsEnabled**();
 
+native _void_ **ExiTimer_SetState**(_bool _enabled);
+
 native _int_ **ExiTimer_GetDirectory**(_char_[] buffer, _int_ maxlength);
 
 
