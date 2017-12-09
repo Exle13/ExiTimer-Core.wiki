@@ -99,6 +99,8 @@ native _void_ **ExiTimer_StartTimer**(_int_ client);
 
 native _float_ **ExiTimer_StopTimer**(_int_ client, _bool_ finished = true);
 
+native _float_ **ExiTimer_GetTimerTime**(_int_ client);
+
 native _void_ **ExiTimer_PauseTimer**(_int_ client);
 
 native _void_ **ExiTimer_UnPauseTimer**(_int_ client);
