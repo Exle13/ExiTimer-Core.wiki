@@ -14,6 +14,8 @@ native _void_ **ExiTimer_SetState**(_bool_ state);
 
 native _int_ **ExiTimer_GetDirectory**(_char_[] buffer, _int_ maxlength);
 
+native _int_ **ExiTimer_GetChatPrefix**(_char_[] buffer, _int_ maxlength);
+
 
 # Configs
 native _int_ **ExiTimer_GetConfigFile**(const _char_[] name, _char_[] buffer, _int_ maxlength);
